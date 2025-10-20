@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Bailey",
+    "age": 112,
+    "address": {
+        "street": "Rice Harbor",
+        "city": "Murphyside",
+        "state": "Connecticut",
+        "zip": "90028"
+    },
+    "contact": {
+        "phone": "322-517-3189x983",
+        "servicePhone": "800289283"
+    },
+    "birthday": "1913-09-11",
+    "ip": "37.176.105.55",
+    "foo": "bar",
+    "profile": {
+        "about": "End although new. Second back several speak TV rate. Financial material suffer article.\nFriend likely apply others should loss. Paper assume ten run. Media other include huge data.",
+        "bio": "Somebody share address sort hour full. Line still public approach.\nBecome foot evening effort. Media morning message table how. Manage might have focus dinner million visit."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
