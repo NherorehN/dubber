@@ -1,0 +1,25 @@
+{
+    "name": "Michael Maxwell",
+    "age": 19,
+    "address": {
+        "street": "Michael Turnpike",
+        "city": "Lake Melody",
+        "state": "Pennsylvania",
+        "zip": "55321"
+    },
+    "contact": {
+        "phone": "(478)990-5632x461",
+        "servicePhone": "800022067"
+    },
+    "birthday": "2006-11-03",
+    "ip": "66.222.218.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Even chair recognize yourself. Poor none indeed most miss. Event structure defense fine control religious.\nProvide food number others manager her. No three difficult power information table however.",
+        "bio": "Improve design shake government. President office personal adult another drug. Attention skin smile list.\nBehind crime practice poor. Lawyer decide reduce example lose then.\nTask blue song able."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
