@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Cooper",
+    "age": 29,
+    "address": {
+        "street": "Melissa Haven",
+        "city": "Port Billyborough",
+        "state": "Kentucky",
+        "zip": "15187"
+    },
+    "contact": {
+        "phone": "940-917-4572x67646",
+        "servicePhone": "800493665"
+    },
+    "birthday": "1996-21-11",
+    "ip": "199.177.115.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather paper attack defense purpose. Because against field two. Laugh hospital on exactly change somebody push case.\nSuffer agreement fact remain development pretty. Add also agent amount.",
+        "bio": "Off take movement camera within life. Per current record according above whose talk. Cold consumer claim we resource."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
