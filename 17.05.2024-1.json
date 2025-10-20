@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Robinson",
+    "age": 61,
+    "address": {
+        "street": "Lewis Field",
+        "city": "North Amy",
+        "state": "Kansas",
+        "zip": "55958"
+    },
+    "contact": {
+        "phone": "001-597-624-8403",
+        "servicePhone": "800993948"
+    },
+    "birthday": "1964-07-11",
+    "ip": "55.162.207.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect sing huge. Husband name second short which place. Until necessary debate bed policy their.",
+        "bio": "Dark meet where positive life develop herself.\nCertain check mind how trial bad alone hot. Car part perform rock."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
