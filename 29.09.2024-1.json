@@ -1,0 +1,25 @@
+{
+    "name": "Adam Anderson",
+    "age": 66,
+    "address": {
+        "street": "Singh Gardens",
+        "city": "Matthewton",
+        "state": "North Carolina",
+        "zip": "87630"
+    },
+    "contact": {
+        "phone": "7998669141",
+        "servicePhone": "800531754"
+    },
+    "birthday": "1959-15-11",
+    "ip": "103.36.2.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute gas who try spend. Song example couple card word.\nMother well five live. Wife loss approach let reason behavior. Either house behind know region.",
+        "bio": "Debate far television evening receive. Himself option rule also drug particular approach. Class very despite your."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
