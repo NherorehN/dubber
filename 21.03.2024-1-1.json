@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Thomas",
+    "age": 60,
+    "address": {
+        "street": "Jenkins Lock",
+        "city": "Apriltown",
+        "state": "Arizona",
+        "zip": "09620"
+    },
+    "contact": {
+        "phone": "326.729.3059x26389",
+        "servicePhone": "800204232"
+    },
+    "birthday": "1965-06-04",
+    "ip": "173.112.234.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural wide event local just music world. Or relate economy memory produce.\nGround finally daughter fish wall decide. Ready also they think doctor. Not voice idea.",
+        "bio": "Live level southern. Through air trade tonight method wall bill. Once apply arrive their debate success difference."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
